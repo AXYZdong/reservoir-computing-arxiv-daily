@@ -16,11 +16,16 @@ layout: default
 
 This repository collects daily updated papers on Reservoir Computing from [arXiv](https://arxiv.org/), 
 including Echo State Networks (ESN) and Liquid State Machine (LSM).
-## Updated on 2026.12.01
+## Updated on 2026.12.06
 ## Reservoir Computing
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**Low-entanglement tensor-network reservoir computing with memory provided by width**|Ryo Sakai et.al.|[2612.06309](http://arxiv.org/abs/2612.06309)|null|
+|**2026-12-03**|**Reservoir computing with fast-slow separation for robustly reconstructing bifurcations**|Satoshi Oishi et.al.|[2612.05640](http://arxiv.org/abs/2612.05640)|null|
+|**2026-12-03**|**Rank as a memory dial: structure and limits of low-rank echo state networks**|Jongha Jeon et.al.|[2612.05144](http://arxiv.org/abs/2612.05144)|null|
+|**2026-11-30**|**Beyond Uniform Delays: Structured Memory for Nonlinear Vector Autoregressive Forecasting**|Gonzalo Uribarri et.al.|[2612.00374](http://arxiv.org/abs/2612.00374)|null|
+|**2026-11-30**|**Decoupling Temporal Memory from Representational Width in Vector-Symbolic Computing via Legendre Memory**|Ryozo Masukawa et.al.|[2612.00269](http://arxiv.org/abs/2612.00269)|null|
 |**2026-11-28**|**The power of quantum reservoir computing**|Minwoo James Kim et.al.|[2611.38598](http://arxiv.org/abs/2611.38598)|null|
 |**2026-11-26**|**Task-aligned bosonic quantum reservoir computing with SNAP encoding**|Lu-Fan Zhang et.al.|[2611.35726](http://arxiv.org/abs/2611.35726)|null|
 |**2026-11-26**|**What does a learned post-equalizer correct in AFDM : Pilot-induced Bussgang gain mismatch under power amplifier nonlinearity and phase noise**|Mohammad Tasin et.al.|[2611.35616](http://arxiv.org/abs/2611.35616)|null|
@@ -491,6 +496,11 @@ including Echo State Networks (ESN) and Liquid State Machine (LSM).
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**Low-entanglement tensor-network reservoir computing with memory provided by width**|Ryo Sakai et.al.|[2612.06309](http://arxiv.org/abs/2612.06309)|null|
+|**2026-12-03**|**Learning-based predictive control of the cooling system of a large business center**|Enrico Terzi et.al.|[2612.06214](http://arxiv.org/abs/2612.06214)|null|
+|**2026-12-03**|**Understanding the Role of Dropout in Deep Echo State Networks**|Mario Mallea et.al.|[2612.05500](http://arxiv.org/abs/2612.05500)|null|
+|**2026-12-03**|**Rank as a memory dial: structure and limits of low-rank echo state networks**|Jongha Jeon et.al.|[2612.05144](http://arxiv.org/abs/2612.05144)|null|
+|**2026-11-30**|**Decoupling Temporal Memory from Representational Width in Vector-Symbolic Computing via Legendre Memory**|Ryozo Masukawa et.al.|[2612.00269](http://arxiv.org/abs/2612.00269)|null|
 |**2026-11-29**|**Data-Driven Multi-Rate Predictive Control with Echo State Networks for Safe Production Maximisation of a Subsea Electrical Submersible Pump: From Historical Data to Field Deployment**|Erbet Almeida Costa et.al.|[2611.39568](http://arxiv.org/abs/2611.39568)|null|
 |**2026-11-26**|**Chaos Gaussian Splatting: Polynomial Regression with Gaussian Splats for Chaotic Maps with Gradient Discontinuities**|Daniel Ortiz Valete et.al.|[2611.35989](http://arxiv.org/abs/2611.35989)|null|
 |**2026-11-25**|**Error Bounds and Periodic-Point Approximation in Autonomous Echo State Networks**|Taheer Jooma Abbajee et.al.|[2611.35155](http://arxiv.org/abs/2611.35155)|null|
