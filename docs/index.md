@@ -16,11 +16,21 @@ layout: default
 
 This repository collects daily updated papers on Reservoir Computing from [arXiv](https://arxiv.org/), 
 including Echo State Networks (ESN) and Liquid State Machine (LSM).
-## Updated on 2026.12.07
+## Updated on 2026.12.11
 ## Reservoir Computing
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**All-Optical Physical Reservoir Computing Across Nine Decades of Time Enabled by Hybrid Perovskite Opto-Ionics**|Philipp Kollenz et.al.|[2612.17082](http://arxiv.org/abs/2612.17082)|null|
+|**2026-12-10**|**Universal physical reservoir computing with dipole-coupled nanoscale magnets**|Md Fahim F Chowdhury et.al.|[2612.16975](http://arxiv.org/abs/2612.16975)|null|
+|**2026-12-10**|**Leveraging Quantum Game Readouts in Reservoir Computing for Robust Photovoltaic Output Forecasting**|Georgios D. Varsamis et.al.|[2612.16625](http://arxiv.org/abs/2612.16625)|null|
+|**2026-12-10**|**What can a reservoir compute? Revealing computational structure from quantum dynamics**|Maxime Jeanfavre et.al.|[2612.16542](http://arxiv.org/abs/2612.16542)|null|
+|**2026-12-09**|**Quantum Reservoir Computing as a Denoiser for Diffusion-Based Quantum-State Reconstruction and Image Generation**|Giovanni S. Franco et.al.|[2612.15362](http://arxiv.org/abs/2612.15362)|null|
+|**2026-12-09**|**Shaping measurement back-action in online quantum reservoir computing**|Laia Domingo et.al.|[2612.15267](http://arxiv.org/abs/2612.15267)|null|
+|**2026-12-08**|**Graphs and Complex Networks in Quantum Information Theory: Realistic and Resource-Aware Quantum Information Processing**|Alessandro Romancino et.al.|[2612.13887](http://arxiv.org/abs/2612.13887)|null|
+|**2026-12-08**|**Cross-domain equalization for CP-OFDM using two-dimensional reservoir computing**|Vineetha Yogesh et.al.|[2612.13606](http://arxiv.org/abs/2612.13606)|null|
+|**2026-12-08**|**Advancing broad learning through structured feature generation**|Mario Mallea et.al.|[2612.12941](http://arxiv.org/abs/2612.12941)|null|
+|**2026-12-07**|**Physics-guided inverse design of integrated photonic equalisers**|Ruben Van Assche et.al.|[2612.11161](http://arxiv.org/abs/2612.11161)|null|
 |**2026-12-03**|**Low-entanglement tensor-network reservoir computing with memory provided by width**|Ryo Sakai et.al.|[2612.06309](http://arxiv.org/abs/2612.06309)|null|
 |**2026-12-03**|**Reservoir computing with fast-slow separation for robustly reconstructing bifurcations**|Satoshi Oishi et.al.|[2612.05640](http://arxiv.org/abs/2612.05640)|null|
 |**2026-12-03**|**Rank as a memory dial: structure and limits of low-rank echo state networks**|Jongha Jeon et.al.|[2612.05144](http://arxiv.org/abs/2612.05144)|null|
