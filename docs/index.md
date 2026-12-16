@@ -16,11 +16,19 @@ layout: default
 
 This repository collects daily updated papers on Reservoir Computing from [arXiv](https://arxiv.org/), 
 including Echo State Networks (ESN) and Liquid State Machine (LSM).
-## Updated on 2026.12.15
+## Updated on 2026.12.16
 ## Reservoir Computing
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-14**|**Dynamical readout enrichment for quantum reservoir computing**|Roland Weiszmüller et.al.|[2612.21893](http://arxiv.org/abs/2612.21893)|null|
+|**2026-12-14**|**Efficient property learning via continuous-variable quantum reservoirs**|Junjie Yi et.al.|[2612.21577](http://arxiv.org/abs/2612.21577)|null|
+|**2026-12-14**|**Reservoir computing plays Super Mario World: a frozen echo state network trained by imitating a save-state planner**|Felix Köster et.al.|[2612.21265](http://arxiv.org/abs/2612.21265)|null|
+|**2026-12-13**|**Reservoir Computing with Circulant Matrices**|Kenny Schlegel et.al.|[2612.21242](http://arxiv.org/abs/2612.21242)|null|
+|**2026-12-13**|**Task-adaptive physical reservoir computing through collective-mode selection in skyrmion spring oscillator**|Shizhu Qiao et.al.|[2612.20724](http://arxiv.org/abs/2612.20724)|null|
+|**2026-12-11**|**Multi-Task Quantum Reservoir Computing with Optomechanical and Kerr Nonlinearities**|S. W. Parsons-Hall et.al.|[2612.19485](http://arxiv.org/abs/2612.19485)|null|
+|**2026-12-11**|**Single-Device Physical Reservoir Computing for Physiological Sensing and Neuromorphic Hardware Monitoring**|Nithil Harris Manimaran et.al.|[2612.19392](http://arxiv.org/abs/2612.19392)|null|
+|**2026-12-11**|**Balancing Stability and Expressivity in Reservoir Computing**|Trevor Larsen et.al.|[2612.18872](http://arxiv.org/abs/2612.18872)|null|
 |**2026-12-10**|**All-Optical Physical Reservoir Computing Across Nine Decades of Time Enabled by Hybrid Perovskite Opto-Ionics**|Philipp Kollenz et.al.|[2612.17082](http://arxiv.org/abs/2612.17082)|null|
 |**2026-12-10**|**Universal physical reservoir computing with dipole-coupled nanoscale magnets**|Md Fahim F Chowdhury et.al.|[2612.16975](http://arxiv.org/abs/2612.16975)|null|
 |**2026-12-10**|**Leveraging Quantum Game Readouts in Reservoir Computing for Robust Photovoltaic Output Forecasting**|Georgios D. Varsamis et.al.|[2612.16625](http://arxiv.org/abs/2612.16625)|null|
@@ -506,8 +514,9 @@ including Echo State Networks (ESN) and Liquid State Machine (LSM).
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-14**|**Reservoir computing plays Super Mario World: a frozen echo state network trained by imitating a save-state planner**|Felix Köster et.al.|[2612.21265](http://arxiv.org/abs/2612.21265)|null|
 |**2026-12-03**|**Low-entanglement tensor-network reservoir computing with memory provided by width**|Ryo Sakai et.al.|[2612.06309](http://arxiv.org/abs/2612.06309)|null|
-|**2026-12-03**|**Learning-based predictive control of the cooling system of a large business center**|Enrico Terzi et.al.|[2612.06214](http://arxiv.org/abs/2612.06214)|null|
+|**2026-12-14**|**Learning-based predictive control of the cooling system of a large business centre**|Enrico Terzi et.al.|[2612.06214](http://arxiv.org/abs/2612.06214)|null|
 |**2026-12-03**|**Understanding the Role of Dropout in Deep Echo State Networks**|Mario Mallea et.al.|[2612.05500](http://arxiv.org/abs/2612.05500)|null|
 |**2026-12-03**|**Rank as a memory dial: structure and limits of low-rank echo state networks**|Jongha Jeon et.al.|[2612.05144](http://arxiv.org/abs/2612.05144)|null|
 |**2026-11-30**|**Decoupling Temporal Memory from Representational Width in Vector-Symbolic Computing via Legendre Memory**|Ryozo Masukawa et.al.|[2612.00269](http://arxiv.org/abs/2612.00269)|null|
