@@ -16,11 +16,14 @@ layout: default
 
 This repository collects daily updated papers on Reservoir Computing from [arXiv](https://arxiv.org/), 
 including Echo State Networks (ESN) and Liquid State Machine (LSM).
-## Updated on 2026.12.16
+## Updated on 2026.12.21
 ## Reservoir Computing
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**Photonic cluster states across time and frequency**|Émilie Gillet et.al.|[2612.29116](http://arxiv.org/abs/2612.29116)|null|
+|**2026-12-16**|**The Shape of Memory: Topological Realization Theory for State-Affine Systems**|Bálint Daróczy et.al.|[2612.26108](http://arxiv.org/abs/2612.26108)|null|
+|**2026-12-16**|**Reservoir computing for measure synchronization in a two-species bosonic Josephson junction: critical scaling and phase locking**|Tianyang Zhang et.al.|[2612.25826](http://arxiv.org/abs/2612.25826)|null|
 |**2026-12-14**|**Dynamical readout enrichment for quantum reservoir computing**|Roland Weiszmüller et.al.|[2612.21893](http://arxiv.org/abs/2612.21893)|null|
 |**2026-12-14**|**Efficient property learning via continuous-variable quantum reservoirs**|Junjie Yi et.al.|[2612.21577](http://arxiv.org/abs/2612.21577)|null|
 |**2026-12-14**|**Reservoir computing plays Super Mario World: a frozen echo state network trained by imitating a save-state planner**|Felix Köster et.al.|[2612.21265](http://arxiv.org/abs/2612.21265)|null|
@@ -514,11 +517,12 @@ including Echo State Networks (ESN) and Liquid State Machine (LSM).
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-16**|**The Shape of Memory: Topological Realization Theory for State-Affine Systems**|Bálint Daróczy et.al.|[2612.26108](http://arxiv.org/abs/2612.26108)|null|
 |**2026-12-14**|**Reservoir computing plays Super Mario World: a frozen echo state network trained by imitating a save-state planner**|Felix Köster et.al.|[2612.21265](http://arxiv.org/abs/2612.21265)|null|
 |**2026-12-03**|**Low-entanglement tensor-network reservoir computing with memory provided by width**|Ryo Sakai et.al.|[2612.06309](http://arxiv.org/abs/2612.06309)|null|
 |**2026-12-14**|**Learning-based predictive control of the cooling system of a large business centre**|Enrico Terzi et.al.|[2612.06214](http://arxiv.org/abs/2612.06214)|null|
 |**2026-12-03**|**Understanding the Role of Dropout in Deep Echo State Networks**|Mario Mallea et.al.|[2612.05500](http://arxiv.org/abs/2612.05500)|null|
-|**2026-12-03**|**Rank as a memory dial: structure and limits of low-rank echo state networks**|Jongha Jeon et.al.|[2612.05144](http://arxiv.org/abs/2612.05144)|null|
+|**2026-12-17**|**Rank as a memory dial: structure and limits of low-rank echo state networks**|Jongha Jeon et.al.|[2612.05144](http://arxiv.org/abs/2612.05144)|null|
 |**2026-11-30**|**Decoupling Temporal Memory from Representational Width in Vector-Symbolic Computing via Legendre Memory**|Ryozo Masukawa et.al.|[2612.00269](http://arxiv.org/abs/2612.00269)|null|
 |**2026-11-29**|**Data-Driven Multi-Rate Predictive Control with Echo State Networks for Safe Production Maximisation of a Subsea Electrical Submersible Pump: From Historical Data to Field Deployment**|Erbet Almeida Costa et.al.|[2611.39568](http://arxiv.org/abs/2611.39568)|null|
 |**2026-11-26**|**Chaos Gaussian Splatting: Polynomial Regression with Gaussian Splats for Chaotic Maps with Gradient Discontinuities**|Daniel Ortiz Valete et.al.|[2611.35989](http://arxiv.org/abs/2611.35989)|null|
