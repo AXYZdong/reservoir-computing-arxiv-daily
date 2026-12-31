@@ -16,11 +16,18 @@ layout: default
 
 This repository collects daily updated papers on Reservoir Computing from [arXiv](https://arxiv.org/), 
 including Echo State Networks (ESN) and Liquid State Machine (LSM).
-## Updated on 2026.12.28
+## Updated on 2026.12.31
 ## Reservoir Computing
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-29**|**Current-controlled task-adaptive reservoir computing with topological magnetic soliton spring oscillators**|Shizhu Qiao et.al.|[2612.45951](http://arxiv.org/abs/2612.45951)|null|
+|**2026-12-29**|**Scalable photonic neural processing on networking chiplets**|Mitsumasa Nakajima et.al.|[2612.45924](http://arxiv.org/abs/2612.45924)|null|
+|**2026-12-29**|**A thermally activated Josephson junction probabilistic bit and its computational applications**|Xin Zhang et.al.|[2612.45834](http://arxiv.org/abs/2612.45834)|null|
+|**2026-12-28**|**Echo State Networks for Time Series Forecasting: Literature Review and Bibliometric Analysis**|Alexander Häußer et.al.|[2612.44799](http://arxiv.org/abs/2612.44799)|null|
+|**2026-12-26**|**Recurrence-free quantum reservoir computing for time-series forecasting of chaotic dynamics from partial differential equations**|Adrien Venot Marco et.al.|[2612.43044](http://arxiv.org/abs/2612.43044)|null|
+|**2026-12-26**|**Transfer learning for photonic reservoir computing using a semiconductor laser**|Rie Sakamaki et.al.|[2612.42886](http://arxiv.org/abs/2612.42886)|null|
+|**2026-12-25**|**Quantum Machine Learning: Promise, Reality, and Roadmap**|Mostafizur Rahaman Laskar et.al.|[2612.42099](http://arxiv.org/abs/2612.42099)|null|
 |**2026-12-23**|**Measurement-efficient hybrid quantum-classical reservoir computing on a Rydberg processor**|Filip Wudarski et.al.|[2612.39327](http://arxiv.org/abs/2612.39327)|null|
 |**2026-12-23**|**Robust parametric generation of nonlinear magnonics for unconventional information processing**|Moojune Song et.al.|[2612.39127](http://arxiv.org/abs/2612.39127)|null|
 |**2026-12-23**|**Characterizing task-dependent reservoir performance with Koopman-based descriptors**|Yamato Sakurai et.al.|[2612.38073](http://arxiv.org/abs/2612.38073)|null|
@@ -523,6 +530,7 @@ including Echo State Networks (ESN) and Liquid State Machine (LSM).
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-28**|**Echo State Networks for Time Series Forecasting: Literature Review and Bibliometric Analysis**|Alexander Häußer et.al.|[2612.44799](http://arxiv.org/abs/2612.44799)|null|
 |**2026-12-24**|**Transformer-Enhanced Quantum-Inspired Small-World Deep Echo State Network for Speech Emotion Recognition**|Hafiz Arslan Ramzan et.al.|[2612.40426](http://arxiv.org/abs/2612.40426)|null|
 |**2026-12-23**|**Characterizing task-dependent reservoir performance with Koopman-based descriptors**|Yamato Sakurai et.al.|[2612.38073](http://arxiv.org/abs/2612.38073)|null|
 |**2026-12-22**|**Quantum Echo State Networks for Multi-Step Forecasting of Chaotic Dynamics**|Giorgio Panichi et.al.|[2612.37910](http://arxiv.org/abs/2612.37910)|null|

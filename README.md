@@ -12,7 +12,7 @@
 
 This repository collects daily updated papers on Reservoir Computing from [arXiv](https://arxiv.org/), 
 including Echo State Networks (ESN) and Liquid State Machine (LSM).
-## Updated on 2026.12.28
+## Updated on 2026.12.31
 <details>
   <summary>Table of Contents</summary>
   <ol>
@@ -26,6 +26,13 @@ including Echo State Networks (ESN) and Liquid State Machine (LSM).
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-29**|**Current-controlled task-adaptive reservoir computing with topological magnetic soliton spring oscillators**|Shizhu Qiao et.al.|[2612.45951](http://arxiv.org/abs/2612.45951)|null|
+|**2026-12-29**|**Scalable photonic neural processing on networking chiplets**|Mitsumasa Nakajima et.al.|[2612.45924](http://arxiv.org/abs/2612.45924)|null|
+|**2026-12-29**|**A thermally activated Josephson junction probabilistic bit and its computational applications**|Xin Zhang et.al.|[2612.45834](http://arxiv.org/abs/2612.45834)|null|
+|**2026-12-28**|**Echo State Networks for Time Series Forecasting: Literature Review and Bibliometric Analysis**|Alexander Häußer et.al.|[2612.44799](http://arxiv.org/abs/2612.44799)|null|
+|**2026-12-26**|**Recurrence-free quantum reservoir computing for time-series forecasting of chaotic dynamics from partial differential equations**|Adrien Venot Marco et.al.|[2612.43044](http://arxiv.org/abs/2612.43044)|null|
+|**2026-12-26**|**Transfer learning for photonic reservoir computing using a semiconductor laser**|Rie Sakamaki et.al.|[2612.42886](http://arxiv.org/abs/2612.42886)|null|
+|**2026-12-25**|**Quantum Machine Learning: Promise, Reality, and Roadmap**|Mostafizur Rahaman Laskar et.al.|[2612.42099](http://arxiv.org/abs/2612.42099)|null|
 |**2026-12-23**|**Measurement-efficient hybrid quantum-classical reservoir computing on a Rydberg processor**|Filip Wudarski et.al.|[2612.39327](http://arxiv.org/abs/2612.39327)|null|
 |**2026-12-23**|**Robust parametric generation of nonlinear magnonics for unconventional information processing**|Moojune Song et.al.|[2612.39127](http://arxiv.org/abs/2612.39127)|null|
 |**2026-12-23**|**Characterizing task-dependent reservoir performance with Koopman-based descriptors**|Yamato Sakurai et.al.|[2612.38073](http://arxiv.org/abs/2612.38073)|null|
@@ -524,12 +531,13 @@ including Echo State Networks (ESN) and Liquid State Machine (LSM).
 |**2025-05-19**|**Phase transitions from linear to nonlinear information processing in neural networks**|Masaya Matsumura et.al.|[2505.13003](http://arxiv.org/abs/2505.13003)|null|
 |**2025-05-20**|**Exponential concentration and symmetries in Quantum Reservoir Computing**|Antonio Sannia et.al.|[2505.10062](http://arxiv.org/abs/2505.10062)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
 
 ## ESN
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-28**|**Echo State Networks for Time Series Forecasting: Literature Review and Bibliometric Analysis**|Alexander Häußer et.al.|[2612.44799](http://arxiv.org/abs/2612.44799)|null|
 |**2026-12-24**|**Transformer-Enhanced Quantum-Inspired Small-World Deep Echo State Network for Speech Emotion Recognition**|Hafiz Arslan Ramzan et.al.|[2612.40426](http://arxiv.org/abs/2612.40426)|null|
 |**2026-12-23**|**Characterizing task-dependent reservoir performance with Koopman-based descriptors**|Yamato Sakurai et.al.|[2612.38073](http://arxiv.org/abs/2612.38073)|null|
 |**2026-12-22**|**Quantum Echo State Networks for Multi-Step Forecasting of Chaotic Dynamics**|Giorgio Panichi et.al.|[2612.37910](http://arxiv.org/abs/2612.37910)|null|
@@ -678,7 +686,7 @@ including Echo State Networks (ESN) and Liquid State Machine (LSM).
 |**2024-08-28**|**Machine Learning of Nonlinear Dynamical Systems with Control Parameters Using Feedforward Neural Networks**|Hidetsugu Sakaguchi et.al.|[2409.07468](http://arxiv.org/abs/2409.07468)|null|
 |**2024-12-27**|**Control Pneumatic Soft Bending Actuator with Feedforward Hysteresis Compensation by Pneumatic Physical Reservoir Computing**|Junyi Shen et.al.|[2409.06961](http://arxiv.org/abs/2409.06961)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
 
 ## LSM
 
@@ -741,7 +749,7 @@ including Echo State Networks (ESN) and Liquid State Machine (LSM).
 |**2014-11-20**|**Liquid State Machine with Dendritically Enhanced Readout for Low-power, Neuromorphic VLSI Implementations**|Subhrajit Roy et.al.|[1411.5458](http://arxiv.org/abs/1411.5458)|null|
 |**2011-07-08**|**Liquid State Machines in Adbiatic Quantum Computers for General Computation**|Joshua Jay Herman et.al.|[0709.0883](http://arxiv.org/abs/0709.0883)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/AXYZdong/reservoir-computing-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/AXYZdong/reservoir-computing-arxiv-daily/graphs/contributors
